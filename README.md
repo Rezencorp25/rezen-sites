@@ -7,6 +7,24 @@ Questo repository implementa **DOC 1 — Prototype Build**.
 
 ---
 
+## Stack tecnologico
+
+- **Frontend**: Next.js 16.2 + React 19 + TypeScript 5
+- **Styling**: Tailwind CSS 4 + Class Variance Authority + Lucide Icons
+- **Backend & Database**: Firebase (Auth + Firestore) + Firebase Admin SDK
+- **AI Integration**: Anthropic Claude API (@anthropic-ai/sdk)
+- **Form & Validation**: React Hook Form + Zod
+- **UI Components**: shadcn/ui + Base UI + TipTap (editor) + Monaco Editor
+- **Data Visualization**: Recharts + TanStack Table + TanStack Virtual
+- **CMS**: Measured Puck (page builder)
+- **State Management**: Zustand
+- **Drag & Drop**: dnd-kit
+- **Testing**: Vitest + Playwright + Testing Library
+- **Code Parsing**: Babel (parser, traverse, generator)
+- **Utilities**: date-fns, cheerio, jszip, jsPDF, GSAP
+
+---
+
 ## Requisiti
 
 - Node 20+ (testato su Node 24)
