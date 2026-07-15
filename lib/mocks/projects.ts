@@ -83,4 +83,22 @@ export const MOCK_PROJECTS: Project[] = [
     },
     integrations: {},
   },
+  {
+    id: "test",
+    name: "Test",
+    domain: "test.rezen.sites",
+    stagingDomain: "test-staging.rezen.sites",
+    baseDomain: "test-z99.rezen.sites",
+    thumbnail: "/mock-images/thumb-bio.svg",
+    status: "draft",
+    createdAt: new Date("2026-07-15T12:00:00Z"),
+    updatedAt: new Date("2026-07-15T12:00:00Z"),
+    kpis: {
+      pagesPublished: 0,
+      organicTraffic30d: 0,
+      adsenseRevenue30d: 0,
+      seoScore: 0,
+    },
+    integrations: {},
+  },
 ];
