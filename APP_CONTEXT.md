@@ -1,7 +1,10 @@
 # APP_CONTEXT — REZEN-Sites
 
-> **Versione:** 1.0
-> **Ultimo aggiornamento:** 2026-05-15 (bootstrap Verumflow)
+> **Versione:** 1.1
+> **Ultimo aggiornamento:** 2026-07-15 (refresh post-bootstrap — vedi §13)
+> **Ruolo del file:** scheda identità completa dell'app. Una copia vive anche in VerumFlow OS (gestionale) → Documentazione → Governance/REZEN Sites, per il Runner di Produzione: se lo modifichi qui, ri-esegui `scripts/import-governance-docs.ts` nel repo del gestionale per tenerla allineata.
+>
+> ⚠️ **Questo repo è il pilota del Runner di Produzione** (Stanza 5 del gestionale VerumFlow OS, D-010): è il repo di default su cui l'agente automatico clona/edita/apre PR reali quando uno sprint non è collegato a un cliente specifico. Verificare sempre lo stato del branch/PR prima di assumere che una modifica qui sia "solo" lavoro umano.
 
 ---
 
@@ -12,7 +15,7 @@
 | Nome | REZEN-Sites |
 | Dominio business | Piattaforma di generazione siti web AI-driven con visual page builder, design system Luminous Engine, integrazione GitHub |
 | Tagline | (TBD) |
-| Repo GitHub | (da popolare) |
+| Repo GitHub | `Rezencorp25/rezen-sites` |
 | Production URL | N/A (prototype) — Firebase App Hosting `rezen-sites-preview` |
 | Anno di nascita | 2026 |
 
@@ -25,6 +28,12 @@
 **Motivazione**: README dichiara "DOC 1 — Prototype Build, Fase 1 Fondazioni completa". Design system Luminous Engine implementato, login + proxy auth pronti, firestore rules **aperte** (prototipo), seed mock attivo. Non ancora in playbook §8 (app più recente).
 
 **Trigger di passaggio al prossimo stadio**: completamento delle "Fondazioni" + decisione di portare in produzione cliente → Pre-production hardening sprint.
+
+**Aggiornamento post-bootstrap (2026-07-15)** — lo scope è cresciuto molto oltre "Fase 1 Fondazioni" (bootstrap 2026-05-15), non ancora riflesso nel dettaglio di §5/§6/§7 sotto:
+- Piano v2 completo (13 sprint, S5→S15 chiusi): Rank Tracking, moduli SEO/AEO/GEO (AI Visibility/Sentiment/Citations), Onboarding wizard, Reports PDF white-label, Meta Ads + CPL, Self-Service Integrations (6 provider via Secret Manager), multi-LLM GEO tracking (Anthropic/OpenAI/Gemini, cost cap $15/cliente/mese), system-health dashboard, rate-limiting `_rate_limits`.
+- Editor visivo avanzato: color/font picker, image resize, inline editing SPA via `@babel/parser` AST (oltre al Puck base già in §5).
+- **Firestore rules**: verificare stato attuale prima di qualunque deploy verso un cliente reale — non risulta conferma che siano state chiuse dal bootstrap.
+- Dettaglio completo: VerumFlow OS → Documentazione → "REZEN Sites".
 
 ---
 
@@ -209,6 +218,7 @@ Allineato a `compliance-officer/` §2.1:
 - Documentazione cliente: `GO_LIVE_GUIDE.md`, `PROVIDERS_DECISIONS_V2.md`, `SEO_GAPS_AUDIT.md`, `SPRINT_PLAN_V1_TO_V2.md`, `VALIDATION_REPORT.md`
 - AGENTS.md preesistente (regola Next 16 breaking changes): `AGENTS.md`
 - ⚠️ `VerumFlow.zip` 12 MB alla root — verificare contenuto
+- Storico sprint/audit/report: VerumFlow OS (gestionale) → Documentazione → "REZEN Sites" (staging: verumflow-staging.web.app)
 
 ---
 
@@ -216,4 +226,5 @@ Allineato a `compliance-officer/` §2.1:
 
 | Data | Cosa è cambiato | Da chi |
 |------|------------------|--------|
+| 2026-07-15 | Refresh post-bootstrap: repo GitHub reale (§1/§12), avviso repo-pilota del Runner Produzione (header), riepilogo scope v2 S5→S15 (§2) | Claude Code (sessione VerumFlow OS Produzione) |
 | 2026-05-15 | Bootstrap iniziale — file creato a partire dal template + analisi `package.json` (root + functions) + `apphosting.yaml` + `AGENTS.md` preesistente + README + GO_LIVE_GUIDE | _orchestratore Verumflow |
